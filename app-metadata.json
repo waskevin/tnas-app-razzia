@@ -1,13 +1,13 @@
 {
   "name": "Razzia",
   "source": "https://github.com/Ralex91/Razzia",
-  "docker_image": "ralex91/razzia:4.1",
-  "version": "4.1",
+  "docker_image": "ghcr.io/ralex91/razzia:4.1.1",
+  "version": "4.1.1",
   "repository": "https://github.com/waskevin/tnas-app-razzia",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Self-hosted, open-source quiz platform for smaller events.",
+  "description": "Razzia is a self-hosted quiz platform for small events with a web UI, manager password, and persistent quiz configuration.",
   "submission_status": "not_submitted"
 }

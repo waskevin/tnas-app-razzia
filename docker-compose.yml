@@ -1,11 +1,11 @@
 services:
   razzia:
-    image: ralex91/razzia:4.1
+    image: ghcr.io/ralex91/razzia:4.1.1
     restart: unless-stopped
-    user: "1000:1000"
     ports:
       - "14561:3000"
     volumes:
-      - ./data:/data
+      - ./config:/app/config
     environment:
       TZ: Asia/Shanghai
+      MANAGER_PASSWORD: ${MANAGER_PASSWORD:?set a strong MANAGER_PASSWORD}
