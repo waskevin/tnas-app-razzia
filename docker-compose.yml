@@ -1,6 +1,6 @@
 services:
   razzia:
-    image: ghcr.io/ralex91/razzia:4.1.1
+    image: ralex91/razzia:4.1.1
     restart: unless-stopped
     ports:
       - "14561:3000"
