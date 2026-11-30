@@ -47,7 +47,6 @@ docker run -d --name razzia --restart unless-stopped -p 14561:3000 \
 - 上游：https://github.com/Ralex91/Razzia
 - 镜像：https://hub.docker.com/r/ralex91/razzia
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
