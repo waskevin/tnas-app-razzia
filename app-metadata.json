@@ -1,7 +1,7 @@
 {
   "name": "Razzia",
   "source": "https://github.com/Ralex91/Razzia",
-  "docker_image": "ghcr.io/ralex91/razzia:4.1.1",
+  "docker_image": "ralex91/razzia:4.1.1",
   "version": "4.1.1",
   "repository": "https://github.com/waskevin/tnas-app-razzia",
   "architectures": [
